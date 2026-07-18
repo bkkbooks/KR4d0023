@@ -908,6 +908,7 @@ markers:
   - {type: indent, offset: 3182, content: 　　　, id: KR4d0023_krp_020-bkkind65}
   - {type: substitution, offset: 3187, original: 誌, replacement: 志, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16470}}
   - {type: punctuation, offset: 3189, content: (, id: KR4d0023_krp_020-bkkpn1}
+  - {type: voice, offset: 3189, length: 2, name: note, id: n1}
   - {type: punctuation, offset: 3191, content: /, id: KR4d0023_krp_020-bkkpn2}
   - {type: punctuation, offset: 3191, content: ), id: KR4d0023_krp_020-bkkpn3}
   - {type: 'kr:newline', offset: 3191, content: '
@@ -2233,6 +2234,7 @@ markers:
   - {type: line-break, offset: 7884, content: '', id: KR4d0023_WYG_020-25b06}
   - {type: indent, offset: 7884, content: 　　　, id: KR4d0023_krp_020-bkkind146}
   - {type: punctuation, offset: 7884, content: (, id: KR4d0023_krp_020-bkkpn4}
+  - {type: voice, offset: 7884, length: 2, name: note, id: n2}
   - {type: punctuation, offset: 7886, content: /, id: KR4d0023_krp_020-bkkpn5}
   - {type: punctuation, offset: 7886, content: ), id: KR4d0023_krp_020-bkkpn6}
   - {type: 'kr:newline', offset: 7886, content: '
@@ -2554,6 +2556,7 @@ markers:
   - {type: line-break, offset: 8958, content: '', id: KR4d0023_WYG_020-29a05}
   - {type: indent, offset: 8958, content: 　　　, id: KR4d0023_krp_020-bkkind169}
   - {type: punctuation, offset: 8963, content: (, id: KR4d0023_krp_020-bkkpn7}
+  - {type: voice, offset: 8963, length: 2, name: note, id: n3}
   - {type: punctuation, offset: 8965, content: /, id: KR4d0023_krp_020-bkkpn8}
   - {type: punctuation, offset: 8965, content: ), id: KR4d0023_krp_020-bkkpn9}
   - {type: 'kr:newline', offset: 8965, content: '
@@ -3257,4 +3260,4 @@ markers:
 
       ', id: KR4d0023_krp_020-bkkkrnewl647}
   back: []
-hash: sha256:5e7909b1e8364f927c8a529fb968bfa97ea6ceb94af4081098b842d4f8bfa0e9
+hash: sha256:3118c0afcd2ca3ae50e815b99179ee4ee3241c0fe18b0a4458c52da076f62136

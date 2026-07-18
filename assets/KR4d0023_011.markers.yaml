@@ -237,6 +237,7 @@ markers:
   - {type: indent, offset: 730, content: 　　　, id: KR4d0023_krp_011-bkkind13}
   - {type: substitution, offset: 741, original: 勲, replacement: 勳, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20646}}
   - {type: punctuation, offset: 742, content: (, id: KR4d0023_krp_011-bkkpn1}
+  - {type: voice, offset: 742, length: 4, name: note, id: n1}
   - {type: punctuation, offset: 744, content: /, id: KR4d0023_krp_011-bkkpn2}
   - {type: punctuation, offset: 746, content: ), id: KR4d0023_krp_011-bkkpn3}
   - {type: 'kr:newline', offset: 746, content: '
@@ -2082,4 +2083,4 @@ markers:
 
       ', id: KR4d0023_krp_011-bkkkrnewl431}
   back: []
-hash: sha256:6fae0c0ab27c718f7b7e77de2bd842786b22f4be1b3340190b198b180ee3d8f0
+hash: sha256:2e1ab21f4e29b3eeee35c36ece4672e6e159509feeef38def415165cddd50bc5
